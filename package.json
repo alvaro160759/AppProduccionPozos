@@ -1,0 +1,76 @@
+{
+  "name": "com.cayalti.produccionpozos",
+  "displayName": "appProduccionPozos",
+  "version": "1.0.0",
+  "homepage": "./",
+  "description": "A sample Apache Cordova application that responds to the deviceready event.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --mode production --base=./",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.10.0",
+    "@emotion/styled": "^11.10.0",
+    "@mui/lab": "^5.0.0-alpha.140",
+    "@mui/material": "^5.14.5",
+    "@reduxjs/toolkit": "^1.9.5",
+    "axios": "^1.4.0",
+    "dateformat": "^5.0.3",
+    "dexie": "^3.2.2",
+    "dexie-react-hooks": "^1.1.1",
+    "js-md5": "^0.7.3",
+    "js-sha256": "^0.11.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^4.10.1",
+    "react-redux": "^8.1.2",
+    "react-router-dom": "^6.3.0",
+    "react-toastify": "^10.0.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.55",
+    "@types/react-dom": "^18.2.19",
+    "@vitejs/plugin-react": "^2.1.0",
+    "cordova-android": "^10.1.2",
+    "cordova-plugin-androidx": "^3.0.0",
+    "cordova-plugin-androidx-adapter": "^1.1.3",
+    "cordova-plugin-app-update": "^2.0.2",
+    "cordova-plugin-appminimize": "^1.0.1",
+    "cordova-plugin-appversion": "^1.0.0",
+    "cordova-plugin-background-mode": "^0.7.3",
+    "cordova-plugin-device": "^2.1.0",
+    "cordova-plugin-dialogs": "^2.0.2",
+    "cordova-plugin-lottie-splashscreen": "^0.9.6",
+    "cordova-plugin-statusbar": "^3.0.0",
+    "eslint": "^8.56.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.5",
+    "vite": "^3.1.0"
+  },
+  "keywords": [
+    "ecosystem:cordova"
+  ],
+  "author": "Apache Cordova Team",
+  "license": "Apache-2.0",
+  "cordova": {
+    "platforms": [
+      "android"
+    ],
+    "plugins": {
+      "cordova-plugin-androidx": {},
+      "cordova-plugin-androidx-adapter": {},
+      "cordova-plugin-android-permissions": {},
+      "cordova-plugin-appminimize": {},
+      "cordova-plugin-lottie-splashscreen": {},
+      "cordova-plugin-statusbar": {},
+      "cordova-plugin-app-update": {},
+      "cordova-plugin-background-mode": {},
+      "cordova-plugin-appversion": {},
+      "cordova-plugin-device": {},
+      "cordova-plugin-dialogs": {}
+    }
+  }
+}
